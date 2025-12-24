@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Cache directory for exported files -->
+    <cache-path name="exports" path="exports/" />
+
+    <!-- External files directory for photos -->
+    <external-files-path name="meter_photos" path="meter_photos/" />
+</paths>
